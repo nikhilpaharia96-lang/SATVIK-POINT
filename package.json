@@ -1,0 +1,1 @@
+{"name":"satvik-point","version":"1.0.0","type":"module","private":true,"description":"Satvik Point restaurant website + management system","scripts":{"start":"node server.js"},"engines":{"node":">=22.13"},"dependencies":{"express":"^4.22.3"}}
