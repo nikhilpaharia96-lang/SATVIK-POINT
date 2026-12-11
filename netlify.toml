@@ -1,0 +1,9 @@
+# Netlify static hosting: serve the website from /public
+[build]
+  publish = "public"
+
+# /admin -> admin.html
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
